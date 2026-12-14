@@ -1,0 +1,1 @@
+# fujishiroharuto.github.io
